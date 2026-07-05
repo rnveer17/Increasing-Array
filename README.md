@@ -38,13 +38,13 @@ The benchmark runs both algorithms on **all CSES test cases**. It reads each `.i
 cargo run --release --bin bench
 ```
 
-**Results(n=20000):**
+**Results(n=200,000):**
 
 | n | Copy (ms) | Tracking (ms) | Diff (ms) |
 |---|---|---|---|
-| 200000 | 0.71 | 0.31 | 0.41|
-| 200000 | 1.04 | 0.45 | 0.59 |
-| 200000 | 0.75 | 0.33 | 0.42 |
+| 200000 | 0.91 | 0.35 | 0.56|
+| 200000 | 1.14 | 0.34 | 0.79 |
+| 200000 | 0.85 | 0.31 | 0.54 |
 
 The tracking version is faster for large arrays (n = 200,000).
 
@@ -77,7 +77,7 @@ The tracking version has no such overhead – it simply reads and compares.
 
 ### Run the main program
 ```bash
-echo "5 3 2 5 1 7" | cargo run
+cargo run
 ```
 
 ### Run the benchmark
